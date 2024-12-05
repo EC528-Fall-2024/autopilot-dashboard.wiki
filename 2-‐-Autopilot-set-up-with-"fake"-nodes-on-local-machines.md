@@ -2,23 +2,29 @@ The following setup is necessary because the Autopilot daemon is configured to w
 
 After installing Autopilot, follow these steps: 
 
-1. `helm uninstall autopilot`
+1. 
+
+      helm uninstall autopilot
 
    * https://helm.sh/docs/intro/install/
 
-2. `helm install autopilot autopilot/autopilot --namespace=default`
+2. 
 
-    Or: `helm upgrade autopilot autopilot/autopilot --install --namespace=default \ --set serviceMonitor.enabled=false`
+      helm install autopilot autopilot/autopilot --namespace=default
 
-    if installation fails try:
+   Or: 
+
+      helm upgrade autopilot autopilot/autopilot --install --namespace=default \ --set serviceMonitor.enabled=false
+
+   if installation fails try:
  
-    `kubectl apply -f`
+      kubectl apply -f
 
-    * https://raw.githubusercontent.com/prometheus-operator/prometheus-operator/v0.49.0/bundle.yaml
+   * https://raw.githubusercontent.com/prometheus-operator/prometheus-operator/v0.49.0/bundle.yaml
 
-    For: WARNING: Kubernetes configuration file is world-readable. This is insecure.
+   For: WARNING: Kubernetes configuration file is world-readable. This is insecure.
 
-    `chmod 600 ~/.kube/config`
+      chmod 600 ~/.kube/config
 
 
 3. Copy+paste and enter the following into the terminal:
