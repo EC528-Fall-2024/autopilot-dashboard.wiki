@@ -1,3 +1,21 @@
+### For Windows OS only:
+
+1. Download **WSL** and make sure that Ubuntu terminal is working:
+
+      https://ubuntu.com/desktop/wsl
+
+2. Get Kubernetes running through Docker Desktop (enable Kubernetes on Docker Desktop)
+
+3. Enable WSL integration on Docker Desktop/Kubernetes
+
+   3.1 On WSL, make sure that default kubernetes cluster is accessible from docker desktop
+
+
+*** 
+
+
+### General tutorial for any OS unless specified:
+
 **1. Download Docker Desktop**
     
    1.1 Make sure to verify your email address, otherwise Kubernetes will fail to start
