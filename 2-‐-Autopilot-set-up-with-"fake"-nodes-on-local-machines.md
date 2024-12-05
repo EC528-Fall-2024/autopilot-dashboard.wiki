@@ -143,7 +143,7 @@ This will give the following. It takes a while for it to stabilize. After stabil
 
 7. In a new terminal, do the following query to health checks:
 
-      curl "http://localhost:3333/status?check=pciebw&host=<name-of-your-node(s)>"
+         curl "http://localhost:3333/status?check=pciebw&host=<name-of-your-node(s)>"
 
    e.g.
    curl "http://localhost:3333/status?check=pciebw&host=autopilot-cluster1-worker"
