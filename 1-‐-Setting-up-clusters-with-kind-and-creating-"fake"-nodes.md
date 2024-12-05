@@ -41,5 +41,7 @@
 
    Output should look like the following:
 
+   ![kubectl get nodes example](https://github.com/EC528-Fall-2024/autopilot-dashboard/blob/main/images/example_output_kubectl_get_nodes.png)
+
       
 Now, please go to the following page to install Autopilot and bypass the requirement of needing to have a GPU to get the Autopilot services to run on the “fake” nodes + manually query Autopilot services: 2 - Autopilot set up with "fake" nodes on local machines	
