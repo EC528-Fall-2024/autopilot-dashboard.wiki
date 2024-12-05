@@ -128,7 +128,7 @@ After doing the steps above, do the following to observe the status of pods/crea
       kubectl get pods -n autopilot
 
 This will give the following. It takes a while for it to stabilize. After stabilization (Status will be Running and Ready 1/1), we can then manually query autopilot service: 
-[insert image]
+![kubectl get pods](https://github.com/EC528-Fall-2024/autopilot-dashboard/blob/main/images/example_kubectl_get_pods.png)
 
 
 5. Set up forward connection:
@@ -150,4 +150,4 @@ This will give the following. It takes a while for it to stabilize. After stabil
 
 
 Output looks like the following. It shows health checks failing. It is expected because these fake nodes do not contain GPU:
-[insert image]
+![health check on fake nodes](https://github.com/EC528-Fall-2024/autopilot-dashboard/blob/main/images/example_healthcheck_fake_nodes.png)
